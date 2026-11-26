@@ -9,25 +9,25 @@
 
 ### Скриншоты
 1----
-![alt text](screenshots/image.png)
+![alt text](screenshots/screenlab1//image.png)
 
 
 2----
-![alt text](screenshots/image-1.png)
+![alt text](screenshots/screenlab1/image-1.png)
 
 
 3----
-![alt text](screenshots/image-2.png)
+![alt text](screenshots/screenlab1/image-2.png)
 
 
 4----
-![alt text](screenshots/image-3.png)
+![alt text](screenshots/screenlab1/image-3.png)
 
 
 5----
-![alt text](screenshots/image-4.png)
+![alt text](screenshots/screenlab1/image-4.png)
 
 
 6----
-![alt text](screenshots/image-5.png)
+![alt text](screenshots/screenlab1/image-5.png)
 Мною были установлены Node.js, VS Code и Git. При установке зависимостей столкнулся с ошибкой "npm is not recognized" — проблема решилась после перезапуска VS Code. Команда `npm i` выполнилась успешно. С инструментами DevTools ознакомился на практике.
