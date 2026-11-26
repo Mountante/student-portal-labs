@@ -55,3 +55,133 @@ a {
   color: var(--color-text-muted);
   font-size: 0.9rem;
 }
+
+/* ===== Форма авторизации ===== */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing-unit) * 1.5);
+  max-width: 380px;
+  margin: 0 auto;
+  padding: calc(var(--spacing-unit) * 3);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-base);
+}
+
+.login-form h1 {
+  margin: 0 0 var(--spacing-unit);
+  font-size: 1.5rem;
+}
+
+.login-form label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+  padding: calc(var(--spacing-unit) * 1.25);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-base);
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.login-form input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-unit);
+  font-weight: 400;
+  font-size: 0.9rem;
+}
+
+.login-form button {
+  margin-top: var(--spacing-unit);
+  padding: calc(var(--spacing-unit) * 1.5);
+  background-color: var(--color-primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-base);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.login-form button:hover {
+  background-color: var(--color-primary-dark);
+}
+
+/* ===== Карточка профиля ===== */
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing-unit) * 3);
+  max-width: 640px;
+  margin: 0 auto;
+  padding: calc(var(--spacing-unit) * 3);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-base);
+}
+
+.profile-card__avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  flex-shrink: 0;
+  margin: 0 auto;
+}
+
+.profile-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing-unit) * 1.5);
+}
+
+.profile-card__name {
+  margin: 0 0 var(--spacing-unit);
+  font-size: 1.4rem;
+}
+
+.profile-field {
+  display: flex;
+  justify-content: space-between;
+  gap: calc(var(--spacing-unit) * 2);
+  padding: calc(var(--spacing-unit) * 1.25) calc(var(--spacing-unit) * 1.5);
+  border-bottom: 1px solid var(--color-border);
+  font-size: 0.95rem;
+}
+
+.profile-field:last-child {
+  border-bottom: none;
+}
+
+.profile-field__label {
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+.profile-field__value {
+  text-align: right;
+}
+
+/* ===== Адаптивность: от 600px — аватар слева, поля справа ===== */
+@media (min-width: 600px) {
+  .profile-card {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .profile-card__avatar {
+    margin: 0;
+  }
+}
