@@ -11,7 +11,13 @@
     <div class="app-header__logo">Личный кабинет студента</div>
   </header>
   <main class="app-main">
-    <section class="profile-card">
+    <nav class="tabs">
+      <button class="tab-button is-active" data-target="#tab-profile">Профиль</button>
+      <button class="tab-button" data-target="#tab-grades">Оценки</button>
+      <button class="tab-button" data-target="#tab-about">О себе</button>
+    </nav>
+    <section id="tab-profile" class="tab-panel">
+      <section class="profile-card">
         <div class="profile-card__avatar" aria-label="Аватар студента"></div>
         
         <div class="profile-card__info">
@@ -37,6 +43,23 @@
                 <span class="profile-field__value">+7 900 000-00-00</span>
             </div>
         </div>
+      </section>
+    </section>
+
+    <section id="tab-grades" class="tab-panel is-hidden">
+      <section class="profile-card">
+        <h1 class="profile-card__name">Оценки</h1>
+        <ul id="grades-list" class="grades-list"></ul>
+      </section>
+    </section>
+
+    <section id="tab-about" class="tab-panel is-hidden">
+      <section class="profile-card">
+        <h1 class="profile-card__name">О себе</h1>
+        <p>Студент направления "Информационные системы и технологии".
+          Интересуюсь фронтенд-разработкой, также изучая React и современные инструменты веб-разработки.
+        </p>
+      </section>
     </section>
   </main>
 
